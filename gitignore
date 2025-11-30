@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Data (keep only metadata/readme)
+data/*
+!data/README_DATA.md
+
+# Model artifacts
+*.pkl
+*.joblib
+*.json
+
+# OS
+.DS_Store

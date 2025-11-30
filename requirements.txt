@@ -1,0 +1,9 @@
+geopandas
+pandas
+numpy
+xgboost
+scikit-learn
+folium
+branca
+matplotlib
+shapely
